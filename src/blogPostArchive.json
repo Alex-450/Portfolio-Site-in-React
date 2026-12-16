@@ -1,5 +1,15 @@
 [
   {
+    "type": "film",
+    "title": "Manipulation and Control",
+    "topic": "You Can See Everything",
+    "year": "2026",
+    "director": "Nathan Fielder, Lance Oppenheim",
+    "link": "/you-can-see-everything",
+    "dateAdded": "13/07/2026",
+    "description": ""
+  },
+  {
     "type": "creative-writing",
     "title": "Tetep Tentrem",
     "location": "Lombok",
