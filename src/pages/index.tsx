@@ -67,7 +67,7 @@ const HomePage = () => {
           className="home-intro-line"
         >
           <p>
-            Now I'm a software developer at{' '}
+            I worked as a software developer at{' '}
             <a
               href="https://fuga.com"
               target="_blank"
@@ -77,6 +77,16 @@ const HomePage = () => {
             </a>
             .
           </p>
+        </Col>
+      </Row>
+
+      <Row className="slide-in" style={{ animationDelay: '1.5s' }}>
+        <Col
+          xs={{ span: 10, offset: 1 }}
+          md={{ span: 6, offset: 3 }}
+          className="home-intro-line"
+        >
+          <p>I enjoy writing about film, tech and more.</p>
         </Col>
       </Row>
 
